@@ -1,5 +1,6 @@
 // minimal Beispiel für einen Neopixel LED Streifen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-generic-Neopixel
 
 #include <Adafruit_NeoPixel.h>
 
