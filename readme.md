@@ -13,6 +13,8 @@ clone_url: 'https://github.com/Make-Your-School/mks-generic-Neopixel.git'
 repo_prefix: 'mks'
 repo_part: 'Neopixel'
 embedded_example_file: 'examples/LED_Streifen-minimal/LED_Streifen-minimal.ino'
+arduino_libraries:
+    - 'Adafruit NeoPixel'
 status: 'active'
 difficulty: 'advanced'
 ---
