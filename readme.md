@@ -12,7 +12,7 @@ repo_name: 'generic-Neopixel'
 clone_url: 'https://github.com/Make-Your-School/mks-generic-Neopixel.git'
 repo_prefix: 'mks'
 repo_part: 'Neopixel'
-embedded_example_file: 'examples/Neopixel_minimal/Neopixel_minimal.ino'
+embedded_example_file: 'examples/LED_Streifen-minimal/LED_Streifen-minimal.ino'
 status: 'active'
 difficulty: 'advanced'
 ---

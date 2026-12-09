@@ -23,7 +23,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Neopixel_minimal.ino");
+    Serial.println("LED_Streifen-minimal.ino");
 
     // bereite den LED Streifen vor
     streifen.begin();
